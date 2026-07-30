@@ -1,6 +1,6 @@
  <div align="center"><img width="600" alt="Astra_Splash_Cover"  /></div>
 
-# Crows: The Battle Action English Translation
+# CROWS English Translation
 
 An English translation patch for the Sega Saturn Japanese-exclusive side-scrolling beat 'em up, <a href="https://segaretro.org/Crows:_The_Battle_Action_for_SegaSaturn">Crows: The Battle Action</a>.
 
@@ -64,11 +64,11 @@ To make the game entirely playable in English, the following changes have been i
 <table>
   <tr>
     <td><strong>Original Title</strong></td>
-    <td>Cyber Doll</td>
+    <td>クローズ　～ＴＨＥ　ＢＡＴＴＬＥ　ＡＣＴＩＯＮ　ＦＯＲ　ＳＥＧＡＳＡＴＵＲＮ～</td>
   </tr>
   <tr>
     <td><strong>Localized Title</strong></td>
-    <td>Cyber Doll</td>
+    <td>CROWS</td>
   </tr>
   <tr>
     <td><strong>Developer</strong></td>
@@ -76,11 +76,11 @@ To make the game entirely playable in English, the following changes have been i
   </tr>
   <tr>
     <td><strong>Publisher</strong></td>
-    <td>I'MAX</td>
+    <td>ATHENA</td>
   </tr>
     <tr>
     <td><strong>Original Release Date</strong></td>
-    <td>1996-08-09</td>
+    <td>1997-12-18</td>
   </tr>
  </table>
 </div>
