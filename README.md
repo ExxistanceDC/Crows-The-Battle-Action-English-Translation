@@ -2,7 +2,7 @@
 
 # Crows: The Battle Action English Translation
 
-An English translation patch for the Sega Saturn Japanese-exclusive side-scrolling beat 'em up, <a href='[https://en.wikipedia.org/wiki/Cyber_Doll](https://segaretro.org/Crows:_The_Battle_Action_for_SegaSaturn)'>Crows: The Battle Action</a>.
+An English translation patch for the Sega Saturn Japanese-exclusive side-scrolling beat 'em up, <a href="https://segaretro.org/Crows:_The_Battle_Action_for_SegaSaturn">Crows: The Battle Action</a>.
 
 The game itself is based on the manga, <a href="https://en.wikipedia.org/wiki/Crows_(manga)">Crows</a>.
 
