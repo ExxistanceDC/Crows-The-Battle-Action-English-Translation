@@ -113,7 +113,8 @@ The patch is shipped as an XDelta patch.
 ## **Credits**
 
 **Translation**
-- wiredcrackpot
+- Duralumin
+- Exxistance
 
 **Texture Art**
 - Exxistance
