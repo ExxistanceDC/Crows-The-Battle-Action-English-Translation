@@ -23,12 +23,12 @@ CROWS is a rather charming little beat 'em up with a fun SD ("Super Deformed") s
 
 To that end, the following changes have been implemented:
 
-- Full game dialogue translation alongside implementation of single byte encoding with new 8 x 16 monospaced font
-- Translated UI elements
-- Modified name entry scream to support English alphabet
-- Localized title screen (removal of Japanese text)
-- Removal of JP subs in the intro video
-- Translated save warning screens
+- Updated title screen logo
+- Updated logo on Options/Character Select scrolling background screen
+- Translated opening narrative
+- Translated and redrawn character names on Character Select screen
+- Translated and redrawn "Combination Builder" screen
+- 
 
 
 
