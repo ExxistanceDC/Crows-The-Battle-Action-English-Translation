@@ -19,9 +19,9 @@ The game itself is based on the manga, <a href="https://en.wikipedia.org/wiki/Cr
 
 ## **Overview**
 
-Crows: The Battle Action (friends, I'm just gonna call it Crows from here on out).
+Crows: The Battle Action (friends, I'm just gonna call it CROWS from here on out) is a rather charming little beat 'em up a fun SD ("Super Deformed") style to it. The game is extremely playable in its original Japanese, with many existing English elements. But in typical An Exxistance Joint fashion, I wanted to get those last remaining elements translated to English so that the game would be fully localized. 
 
-To make the game entirely playable in English, the following changes have been implemented:
+To that end, the following changes have been implemented:
 
 - Full game dialogue translation alongside implementation of single byte encoding with new 8 x 16 monospaced font
 - Translated UI elements
