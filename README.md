@@ -72,7 +72,7 @@ To that end, the following changes have been implemented:
   </tr>
   <tr>
     <td><strong>Developer</strong></td>
-    <td>Betop</td>
+    <td>ATHENA</td>
   </tr>
   <tr>
     <td><strong>Publisher</strong></td>
