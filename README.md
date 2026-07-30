@@ -36,14 +36,15 @@ To that end, the following changes have been implemented:
 
 <!-- Row 1 -->
 <p>
-  <img width="500" alt="Choose_Professional" src="https://github.com/user-attachments/assets/a9b90e04-88f5-4aea-8b7d-22233bbed9fe" />
-  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/264b8373-07ea-443f-b96e-50940e9ae651" />
+  <img width="500" alt="Title_screen"  />
+  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
+ />
 </p>
 
 <!-- Row 2 -->
 <p>
-  <img width="500" alt="Choose_Professional" src="https://github.com/user-attachments/assets/1d7b32d9-c80d-4b94-bc78-8f9f3ece2e65" />
-  <img width="500" alt="Gameplay_screenshot" src="https://github.com/user-attachments/assets/2ab17fe0-1d9f-4c31-aedd-f5e80cca1e8d" />    
+  <img width="500" alt="Character_Select" src="https://github.com/user-attachments/assets/75e10988-3e5a-4c38-a738-644ca16dc58b"/>
+  <img width="500" alt="Opening_crawl" src="https://github.com/user-attachments/assets/7ced82d2-d6fe-4a2a-b4db-86acbbe0bb97" />    
 </p>
 
 <!-- Row 3 -->
