@@ -35,9 +35,9 @@ To that end, the following changes have been implemented:
 
 <!-- Row 1 -->
 <p>
-  <img width="500" alt="Title_screen"  />
-  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
- />
+  <img width="500" alt="Title_screen"  src="https://github.com/user-attachments/assets/ee20f339-1285-469a-a67d-0b85a96e7fa3" />
+
+  <img width="500" alt="Opening_scroll" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
 </p>
 
 <!-- Row 2 -->
@@ -48,15 +48,11 @@ To that end, the following changes have been implemented:
 
 <!-- Row 3 -->
 <p>
-  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/c09c36dd-bc4f-42ea-bd08-df76f5ae6e9c" />
+  <img width="500" alt="Endings_subs" src="https://github.com/user-attachments/assets/93a3c862-c141-4ccd-83c3-35efebb99b98" />
+ />
   <img width="500" alt="Options" src="https://github.com/user-attachments/assets/11b8c1f2-5e0a-44cc-b73c-cf0f13a4ca13" />
 </p>
 
-<!-- Row 4 -->
-<p>
-  <img width="500" alt="Choose_Professional" src="https://github.com/user-attachments/assets/2a344806-8b94-4c5d-b522-e24449898ae2" />
-  <img width="500" alt="Title Screen" src="https://github.com/user-attachments/assets/1a36b523-fa46-4b9d-8038-28ddc5b107d4" />    
-</p>
 
 ## **About the Game**
 
