@@ -106,7 +106,7 @@ The patch is shipped as an XDelta patch.
 
 ## Helpful Game Tips ##
 
-- The game has a robust debug mode where you can play with the battle mode, listen to music tracks, view all story strings, and more. Access it by holding **X + Y + Z** and pressing **Start** during the I'MAX logo.
+- You can get grant yourself additional credits by pressing **Start** on the Title screen, and then pressing **L + R** together. Do this four times and you can increase your maximum credits to nine.
 
 
 
