@@ -98,7 +98,7 @@ The patch is shipped as an XDelta patch.
 
 **--> Important! <--**
 - Tested with release <kbd>Crows - The Battle Action for SegaSaturn (Japan)</kbd>
-- Test in Ymir, Kronos, and Mednafen emulators, and on real hardware with Satiator.
+- Tested in Ymir, Kronos, and Mednafen emulators, and on real hardware with Satiator.
 
 ## Helpful Game Tips ##
 
