@@ -96,7 +96,7 @@ The patch is shipped as an XDelta patch.
 2. Unzip patch bundle
 3. Open **'DeltaPatcher.exe'**
 4. For the Original File, locate Track 01 of the original Crows disc (for example: <kbd>Crows - The Battle Action for SegaSaturn (Japan) (Track 01).bin</kbd> )
-5. Locate the <kbd>Cyber_Doll_English_Translation_v1.0.xdelta</kbd> patch.
+5. Locate the <kbd>Crows_English_Translation_v1.0.xdelta</kbd> patch.
 6. Click **'Apply Patch'**
 7. If successful, Track 01 will be replaced with the patched track.
 
