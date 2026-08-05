@@ -1,6 +1,6 @@
  <div align="center"><img width="600" alt="Astra_Splash_Cover"  /></div>
 
-# CROWS English Translation
+# Crows English Translation
 
 An English translation patch for the Sega Saturn Japanese-exclusive side-scrolling beat 'em up, <a href="https://segaretro.org/Crows:_The_Battle_Action_for_SegaSaturn">Crows: The Battle Action</a>.
 
@@ -19,18 +19,17 @@ The game itself is based on the manga, <a href="https://en.wikipedia.org/wiki/Cr
 
 ## **Overview**
 
-CROWS is a rather charming little beat 'em up with a fun SD ("Super Deformed") style. The game is extremely playable in its original Japanese, with many existing English elements. But in typical **An Exxistance Joint** fashion, I wanted to get those last remaining elements translated to English so that the game would be fully localized. 
+Crows is a rather charming little beat 'em up with a fun SD ("Super Deformed") style. The game is extremely playable in its original Japanese, with many existing English elements. But in typical **An Exxistance Joint** fashion, I wanted to get those last remaining elements translated to English so that the game would be fully localized. 
 
 To that end, the following changes have been implemented:
 
-- Updated title screen logo
-- Updated logo on Options/Character Select scrolling background screen
 - Translated opening narrative
+- Translated and redrawn title screen logo
+- Updated logo on Options/Character Select scrolling background screen
 - Translated and redrawn character names on Character Select screen
 - Translated and redrawn "Combination Builder" screen
-- 
-
-
+- Subtitles added to Japanese-only ending audio 
+- _Extremely_ minor grammatical errors fixed in ending credits
 
 ## **Screenshots**
 
@@ -69,7 +68,7 @@ To that end, the following changes have been implemented:
   </tr>
   <tr>
     <td><strong>Localized Title</strong></td>
-    <td>CROWS</td>
+    <td>Crows</td>
   </tr>
   <tr>
     <td><strong>Developer</strong></td>
