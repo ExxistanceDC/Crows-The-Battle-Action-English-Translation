@@ -24,12 +24,14 @@ Crows is a rather charming little beat 'em up with a fun SD ("Super Deformed") s
 To that end, the following changes have been implemented:
 
 - Translated opening narrative
-- Translated and redrawn title screen logo
+- New English title screen logo
 - Updated logo on Options/Character Select scrolling background screen
 - Translated and redrawn character names on Character Select screen
-- Translated and redrawn "Combination Builder" screen
+- Translated and redrawn "Combination Builder" screen, including all move names
 - Subtitles added to Japanese-only ending audio 
-- _Extremely_ minor grammatical errors fixed in ending credits
+- _Extremely_ minor grammatical errors fixed
+   - End credits: incorrect singular title changed to plural
+   - Small billboard graphic changed from "Now on Sell" to "Now on Sale"
 
 ## **Screenshots**
 
