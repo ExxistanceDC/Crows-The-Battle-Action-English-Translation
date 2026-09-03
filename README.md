@@ -37,7 +37,7 @@ To that end, the following changes have been implemented:
 <p>
   <img width="500" alt="Title_screen"  src="https://github.com/user-attachments/assets/ee20f339-1285-469a-a67d-0b85a96e7fa3" />
 
-  <img width="500" alt="Opening_scroll" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
+  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
 </p>
 
 <!-- Row 2 -->
