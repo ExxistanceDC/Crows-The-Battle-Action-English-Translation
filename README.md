@@ -29,30 +29,36 @@ To that end, the following changes have been implemented:
 - Translated and redrawn character names on Character Select screen
 - Translated and redrawn "Combination Builder" screen, including all move names
 - Subtitles added to Japanese-only ending audio 
-- _Extremely_ minor grammatical errors fixed
+- _Extremely_ minor grammatical errors fixed:
    - End credits: incorrect singular title changed to plural
    - Small billboard graphic changed from "Now on Sell" to "Now on Sale"
+   - "Combination builder" header -> "Combination **B**uilder"
 
 ## **Screenshots**
 
 <!-- Row 1 -->
+<p>
+   <img width="500" alt="GM_fix" src="https://github.com/user-attachments/assets/f2e94ad0-ce31-453e-8cc2-002f59f3dc2d" />
+   <img width="500" alt="Battle" src="https://github.com/user-attachments/assets/90ac3ba0-1e6a-442c-b33a-30f8461787eb" />
+</p>
+
+<!-- Row 2 -->
 <p>
   <img width="500" alt="Title_screen"  src="https://github.com/user-attachments/assets/ee20f339-1285-469a-a67d-0b85a96e7fa3" />
 
   <img width="500" alt="Options" src="https://github.com/user-attachments/assets/5eb680f0-293a-4776-ab09-3478e0f445d5" />
 </p>
 
-<!-- Row 2 -->
-<p>
-  <img width="500" alt="Character_Select" src="https://github.com/user-attachments/assets/75e10988-3e5a-4c38-a738-644ca16dc58b"/>
-  <img width="500" alt="Opening_crawl" src="https://github.com/user-attachments/assets/7ced82d2-d6fe-4a2a-b4db-86acbbe0bb97" />    
-</p>
-
 <!-- Row 3 -->
 <p>
+  <img width="500" alt="Character_Select" src="https://github.com/user-attachments/assets/75e10988-3e5a-4c38-a738-644ca16dc58b"/>
+  <img width="500" alt="Combo_Builder" src="https://github.com/user-attachments/assets/8c908827-0a10-4234-a518-e891fe3036ee" />
+</p>
+
+<!-- Row 4 -->
+<p>
   <img width="500" alt="Endings_subs" src="https://github.com/user-attachments/assets/93a3c862-c141-4ccd-83c3-35efebb99b98" />
- />
-  <img width="500" alt="Options" src="https://github.com/user-attachments/assets/11b8c1f2-5e0a-44cc-b73c-cf0f13a4ca13" />
+  <img width="500" alt="Opening_crawl" src="https://github.com/user-attachments/assets/7ced82d2-d6fe-4a2a-b4db-86acbbe0bb97" />
 </p>
 
 
