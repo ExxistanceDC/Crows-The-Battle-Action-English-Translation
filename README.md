@@ -21,7 +21,7 @@ The game itself is based on the manga, <a href="https://en.wikipedia.org/wiki/Cr
 
 Crows is a rather charming little beat 'em up with a fun SD ("Super Deformed") style. The game is extremely playable in its original Japanese, with many existing English elements. But in typical **An Exxistance Joint<sup>TM</sup>** fashion, I wanted to get those last remaining elements translated to English so that the game would be fully localized. 
 
-To that end, the following changes have been implemented:
+With that goal in mind, the following changes have been implemented:
 
 - Translated opening narrative
 - New English title screen logo
