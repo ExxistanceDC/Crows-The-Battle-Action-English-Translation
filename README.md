@@ -1,4 +1,4 @@
- <div align="center"><img width="600" alt="Astra_Splash_Cover"  /></div>
+ <div align="center"><img src="https://github.com/user-attachments/assets/a2252318-d752-4838-b6e3-b54a1b6662ca" /></div>
 
 # Crows English Translation
 
