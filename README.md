@@ -127,7 +127,7 @@ The patch is shipped as an XDelta patch.
 - Exxistance
 
 **Special Thanks**
-- 
+- Duralumin (for always being willing to jump in and lend their time)
 
 ## **Release Changelog**
 
