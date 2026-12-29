@@ -34,6 +34,8 @@ With that goal in mind, the following changes have been implemented:
    - Small billboard graphic changed from "Now on Sell" to "Now on Sale"
    - "Combination builder" header -> "Combination **B**uilder"
 
+It's worth noting that the original Crows manga will be <a href="https://www.behindthemanga.com/post/kodama-tales-picks-up-manga-series-crows-for-february-2027-release">released in English</a> in February 2027. And while this is a completely unrelated, _unofficial_ effort, it's worth checking out if you're interested!
+
 ## **Screenshots**
 
 <!-- Row 1 -->
